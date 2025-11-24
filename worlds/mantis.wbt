@@ -1,0 +1,169 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/micromagic/mantis/protos/Mantis.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+IMPORTABLE EXTERNPROTO "../protos/WaypointMarker.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+
+WorldInfo {
+  info [
+    "Mantis Hexapod Robot"
+    "Author: Matt Denton"
+  ]
+  title "Mantis Hexapod"
+  ERP 0.62
+  basicTimeStep 10
+  contactProperties [
+    ContactProperties {
+      coulombFriction [
+        12
+      ]
+      softCFM 1e-05
+    }
+  ]
+}
+Viewpoint {
+  orientation 0.4808423395712101 -0.37855861449613376 -0.7908754768397187 4.8257912134373875
+  position -48.34641488495265 -101.43962653655281 91.63834955770274
+  follow "Mantis"
+}
+TexturedBackground {
+}
+DEF RectangleArena RectangleArena {
+  floorSize 100 100
+  wallHeight 5
+}
+TexturedBackgroundLight {
+  luminosity 1.4
+}
+Mantis {
+  hidden position_0_0 -0.6000026416975219
+  hidden position_0_1 3.066797952919198e-05
+  hidden position_0_2 0.6000008865615384
+  hidden position_0_3 -0.6010867727554293
+  hidden position_0_4 1.1361832754491763e-06
+  hidden position_0_5 0.601069752248299
+  hidden rotation_4 0.3494145154396142 -0.662533420248032 -0.6625397825448254 2.469296667943727
+  hidden position_4_0 0.9804653743715177
+  hidden rotation_5 0 0 1 1.106011773059674
+  hidden position_5_0 -2.431867293013952
+  hidden rotation_6 0 0 -0.9999999999999999 2.431867293013952
+  hidden translation_9 1.5952587964788272 -0.0018001546000263602 -0.0006483353647155354
+  hidden rotation_9 -0.9269967742096036 -0.02681312256961213 0.37410965914161587 6.29269533999051e-05
+  hidden rotation_13 0.5773018201435647 -0.5773724929346212 -0.5773764914346512 2.0944806706883883
+  hidden position_13_0 0.6214789779568597
+  hidden rotation_14 0 0 0.9999999999999999 0.4943776084461428
+  hidden position_14_0 -2.3261271679304127
+  hidden rotation_15 0 0 -1 2.3154869613433555
+  hidden translation_18 1.589507769624774 0.002844842930880276 -0.006632978957100022
+  hidden rotation_18 -0.18514999518576625 0.7419875237215845 0.6443399676601025 0.001267888691655397
+  hidden rotation_22 0.801486497011345 -0.4228587082264183 -0.42285920586593356 1.7903111166599335
+  hidden position_22_0 0.9804644909535307
+  hidden rotation_23 0 0 1 1.1078449756002156
+  hidden position_23_0 -2.431869898981578
+  hidden rotation_24 0 0 -1 2.359483390513008
+  hidden translation_27 1.5928384595471083 0.004615829809829108 -0.000246673447392709
+  hidden rotation_27 0.03881806673722576 -0.011849610609888924 0.999176032750575 0.0009305963868578474
+  hidden rotation_31 0.8024185652442327 0.4219709452202725 0.42197744909094 1.7891743584796893
+  hidden position_31_0 0.6212543530896832
+  hidden rotation_32 0 0 1 0.49415751905117766
+  hidden position_32_0 -2.3471677051464215
+  hidden rotation_33 0 0 -1 2.336493763979358
+  hidden translation_36 1.5974623007290925 -0.0019322724719224027 -0.0013396532210663281
+  hidden rotation_36 0.2960526203261617 -0.6858179720294814 0.664835735531254 -0.0001781152176354439
+  hidden rotation_40 0.5779038826887569 0.5770692635407128 0.5770772629811705 2.093571287320589
+  hidden position_40_0 0.9804634202398574
+  hidden rotation_41 0 0 1 1.1055898090071934
+  hidden position_41_0 -2.431862509862698
+  hidden rotation_42 0 0 -1 2.4781131338469056
+  hidden translation_45 1.5902075560389917 0.0024712204660986004 -0.002983454369839933
+  hidden rotation_45 -0.13958768717003806 0.4965810957440321 0.8566927646129479 0.0008169371920333386
+  hidden rotation_49 0.3496105740497867 0.6624808203757067 0.662488950207405 2.468938113733995
+  hidden position_49_0 0.6212899490378353
+  hidden rotation_50 0 0 1 0.4941881225460377
+  hidden position_50_0 -2.34550204473705
+  hidden rotation_51 0 0 -0.9999999999999999 2.3349083376104796
+  hidden translation_54 1.590753167776576 0.005886406047864057 0.003479887149516969
+  hidden rotation_54 -0.11869355819449584 0.36434038376711275 -0.9236708959361893 -0.0013324146749198462
+  translation -24.6856 -15.3515 0.944521
+  rotation 0.0008548193281245544 -0.00017127833570516272 0.9999996199737518 -1.945059604573296
+  supervisor TRUE
+  extensionSlot [
+    Compass {
+    }
+    GPS {
+    }
+  ]
+}
+DEF GOAL Pose {
+  translation -37.93 -45.86 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 1 0.210773
+        metalness 0
+      }
+      geometry Box {
+        size 1 1 1
+      }
+    }
+  ]
+}
+DEF WALL1 Wall {
+  translation -8.14 -34.97 0
+  size 1 30 5
+}
+DEF WALL2 Wall {
+  translation -31.08 40.1 0
+  name "wall(8)"
+  size 1 20 5
+}
+DEF WALL3 Wall {
+  translation 8.54 -31.25 0
+  name "wall(3)"
+  size 1 38 5
+}
+DEF WALL4 Wall {
+  translation 29.02 5.32002 0
+  rotation 0 0 1 1.5708
+  name "wall(4)"
+  size 1 42 5
+}
+DEF WALL5 Wall {
+  translation -30.82 -5.89 0
+  rotation 0 0 1 1.5708
+  name "wall(1)"
+  size 1 38 5
+}
+DEF WALL6 Wall {
+  translation -19.79 16.26 0
+  rotation 0 0 1 1.5708
+  name "wall(9)"
+  size 1 25 5
+}
+DEF WALL7 Wall {
+  translation -11.77 -5.76993 0
+  rotation 0 0 1 -3.1415853071795863
+  name "wall(2)"
+  size 1 5 5
+}
+DEF WALL8 Wall {
+  translation 8.22998 4.83007 0
+  rotation 0 0 1 -3.1415853071795863
+  name "wall(5)"
+  size 1 10 5
+}
+DEF WALL9 Wall {
+  translation -9.13026 39.0301 0
+  rotation 0 0 1 -3.1415853071795863
+  name "wall(7)"
+  size 1 22 5
+}
+DEF WALL10 Wall {
+  translation 8.2299 36.3001 0
+  rotation 0 0 1 -3.1415853071795863
+  name "wall(6)"
+  size 1 28 5
+}

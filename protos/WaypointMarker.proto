@@ -1,0 +1,20 @@
+#VRML_SIM R2023b utf8
+PROTO WaypointMarker [
+  field SFVec3f translation 0 0 0
+] {
+  Transform {
+    translation IS translation
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 1 0 0   # red
+          }
+        }
+        geometry Sphere {
+          radius 0.35
+        }
+      }
+    ]
+  }
+}
